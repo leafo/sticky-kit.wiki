@@ -38,8 +38,7 @@ $(".my-sticky-item").stick_in_parent({
 });
 ```
 
-
-As always, you can find out how use sticky kit and it's parameters from the reference guide: <http://leafo.net/sticky-kit/#reference>
+> As always, you can find out how use sticky-kit and it's parameters from the reference guide: <http://leafo.net/sticky-kit/#reference>
 
 ## My sidebar/sticky bar overlaps the content or footer of the page
 
@@ -61,4 +60,16 @@ You can also tell sticky-kit to `recalc` on every scrollevent as a last ditch ef
 $(".my-sticky-element").stick_in_parent({recalc_every: 1});
 ```
 
-As always, you can find out how use sticky kit and it's parameters from the reference guide: <http://leafo.net/sticky-kit/#reference>
+> As always, you can find out how use sticky-kit and it's parameters from the reference guide: <http://leafo.net/sticky-kit/#reference>
+
+## How do I disable the sticky element on my responsive page
+
+You must manually enable and disable the sticky element in javascript for the different responsive breakpoints. You'll want to code a `onresize` handler that checks the width (or height) of the viewport and turns sticky-kit on or of off depending on the effect you're trying to accomplish.
+
+You can turn off sticky kit with the following code:
+
+```javascript
+$(".my-sticky-element").trigger("sticky_kit:detach");
+```
+
+> As always, you can find out how use sticky-kit and it's parameters from the reference guide: <http://leafo.net/sticky-kit/#reference>
