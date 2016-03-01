@@ -6,7 +6,7 @@
 
 ## My ads/iframe/plugin based content flashes or get removed when it becomes sticky
 
-stickykit uses a spacer element in place of the existing element to reliably take up the same amount of space in the dom when it sticks something. In order to add the spacer element when none is provided, it re-orders the dom, moving your element into the spacer element, leaving the spacer element in the place of the orginal elment.
+sticky-kit uses a spacer element in place of the existing element to reliably take up the same amount of space in the dom when it sticks something. In order to add the spacer element when none is provided, it re-orders the dom, moving your element into the spacer element, leaving the spacer element in the place of the orginal elment.
 
 Due to how plugins and iframes work, this may cause them to reload. If you want the dom hierarchy to be left alone you must provider a spacer element. Your markup should look something like this:
 
@@ -43,7 +43,7 @@ As always, you can find out how use sticky kit and it's parameters from the refe
 
 ## My sidebar/sticky bar overlaps the content or footer of the page
 
-stickykit uses very aggressive caching to avoid doing any size calculations on each scroll of the page. This will ensure that the scroll handler inserted by sticky kit is not inserting any scrolling lag into the page. If the caching gets out of date then the sticky positions may appear broken. This happens when things on the page change size after you've loaded sticky kit.
+sticky-kit uses very aggressive caching to avoid doing any size calculations on each scroll of the page. This will ensure that the scroll handler inserted by sticky kit is not inserting any scrolling lag into the page. If the caching gets out of date then the sticky positions may appear broken. This happens when things on the page change size after you've loaded sticky kit.
 
 You can tell sticky kit to recalculate by triggering the following event on the `body`:
 
@@ -51,11 +51,11 @@ You can tell sticky kit to recalculate by triggering the following event on the 
 $(document.body).trigger("sticky_kit:recalc");
 ```
 
-stickykit will automatically `recalc` in a lot of scenarios, but it can't detect everything about your page. If the overall height of the body is changed, or the size of the viewport is updated, stickykit will automatically recalc.
+sticky-kit will automatically `recalc` in a lot of scenarios, but it can't detect everything about your page. If the overall height of the body is changed, or the size of the viewport is updated, sticky-kit will automatically recalc.
 
 If you have dynamically loading items on the page that do not have a fixed size that aren't caught by the automatic check then you'll need to manually `recalc` when they're loaded. This includes images, unless you've specified their size up front.
 
-You can also tell stickykit to `recalc` on every scrollevent as a last ditch effort, but be warned your scrolling performance may suffer. Pass the `recalc_every` option with a value of 1 to recalculate on every scroll event: 
+You can also tell sticky-kit to `recalc` on every scrollevent as a last ditch effort, but be warned your scrolling performance may suffer. Pass the `recalc_every` option with a value of 1 to recalculate on every scroll event: 
 
 ```javascript
 $(".my-sticky-element").stick_in_parent({recalc_every: 1});
