@@ -2,6 +2,8 @@
 
 **Please don't open issues for these**, this is expected behavior. If you open an issue with one of these problems without saying you read this guide it will be closed immediately.
 
+### Please [read the sticky-kit documentation](http://leafo.net/sticky-kit/#reference), it's covers many of these topics.
+
 ## My ads/iframe/plugin based content flashes or get removed when it becomes sticky
 
 stickykit uses a spacer element in place of the existing element to reliably take up the same amount of space in the dom when it sticks something. In order to add the spacer element when none is provided, it re-orders the dom, moving your element into the spacer element, leaving the spacer element in the place of the orginal elment.
