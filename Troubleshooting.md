@@ -33,8 +33,7 @@ If your element is stuck in a way such that a spacer element is not required (be
 
 ```javascript
 $(".my-sticky-item").stick_in_parent({
-  parent: ".sticky-parent",
-  spacer: ".sticky-spacer",
+  spacer: false
 });
 ```
 
