@@ -38,3 +38,25 @@ $(".my-sticky-item").stick_in_parent({
 
 
 As always, you can find out how use sticky kit and it's parameters from the reference guide: <http://leafo.net/sticky-kit/#reference>
+
+## My sidebar/sticky bar overlaps the content or footer of the page
+
+stickykit uses very aggressive caching to avoid doing any size calculations on each scroll of the page. This will ensure that the scroll handler inserted by sticky kit is not inserting any scrolling lag into the page. If the caching gets out of date then the sticky positions may appear broken. This happens when things on the page change size after you've loaded sticky kit.
+
+You can tell sticky kit to recalculate by triggering the following event on the `body`:
+
+```javascript
+$(document.body).trigger("sticky_kit:recalc");
+```
+
+stickykit will automatically `recalc` in a lot of scenarios, but it can't detect everything about your page. If the overall height of the body is changed, or the size of the viewport is updated, stickykit will automatically recalc.
+
+If you have dynamically loading items on the page that do not have a fixed size that aren't caught by the automatic check then you'll need to manually `recalc` when they're loaded. This includes images, unless you've specified their size up front.
+
+You can also tell stickykit to `recalc` on every scrollevent as a last ditch effort, but be warned your scrolling performance may suffer. Pass the `recalc_every` option with a value of 1 to recalculate on every scroll event: 
+
+```javascript
+$(".my-sticky-element").stick_in_parent({recalc_every: 1});
+```
+
+As always, you can find out how use sticky kit and it's parameters from the reference guide: <http://leafo.net/sticky-kit/#reference>
