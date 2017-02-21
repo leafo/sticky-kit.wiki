@@ -2,7 +2,7 @@
 
 **Please don't open issues for these**, this is expected behavior. If you open an issue with one of these problems without saying you read this guide it will be closed immediately.
 
-### Please [read the sticky-kit documentation](http://leafo.net/sticky-kit/#reference), it's covers many of these topics.
+### Please [read the sticky-kit documentation](http://leafo.net/sticky-kit/#reference), it covers many of these topics.
 
 ## My ads/iframe/plugin based content flashes or get removed when it becomes sticky
 
